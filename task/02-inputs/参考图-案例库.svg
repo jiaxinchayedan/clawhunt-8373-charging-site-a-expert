@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-label="案例库页面参考图：顶栏、筛选栏、读数条与两行案例卡">
+  <title>案例库参考图</title>
+  <desc>自绘参考图。纸白底、墨色字、强调色只用于导航当前项；首屏 1440×900 内放下筛选栏、读数条与两行案例卡。</desc>
+  <rect x="0" y="0" width="1440" height="900" fill="#F6F4EF"/>
+
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <!-- 顶栏 -->
+    <rect x="0" y="0" width="1440" height="64" fill="#FFFFFF"/>
+    <rect x="0" y="63" width="1440" height="1" fill="#D6D1C7"/>
+    <rect x="40" y="18" width="28" height="28" rx="4" fill="#FFFFFF" stroke="#16181B" stroke-width="2"/>
+    <rect x="49" y="22" width="10" height="14" rx="2" fill="none" stroke="#16181B" stroke-width="2"/>
+    <text x="78" y="39" font-size="18" font-weight="700" fill="#16181B">霜岸电桩</text>
+    <text x="1056" y="40" font-size="16" fill="#454A52">首页</text>
+    <text x="1124" y="40" font-size="16" font-weight="600" fill="#BE123C">案例库</text>
+    <rect x="1124" y="62" width="48" height="2" fill="#E11D48"/>
+    <text x="1204" y="40" font-size="16" fill="#454A52">合作咨询</text>
+    <rect x="1300" y="22" width="76" height="24" rx="6" fill="#16181B"/>
+    <text x="1338" y="39" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">咨询单 0</text>
+
+    <!-- 页面标题 -->
+    <text x="40" y="126" font-size="40" font-weight="700" fill="#16181B">案例库</text>
+    <text x="40" y="154" font-size="13" fill="#5C626C">按行业、功率档与车位规模筛选；回收期与单桩投资由案例数据推导。</text>
+
+    <!-- 筛选栏 -->
+    <rect x="40" y="180" width="1360" height="98" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="60" y="220" font-size="13" fill="#454A52">行业</text>
+    <rect x="94" y="192" width="132" height="44" rx="8" fill="#FFFFFF" stroke="#8B867C" stroke-width="1"/>
+    <text x="106" y="220" font-size="16" fill="#16181B">全部行业</text>
+    <text x="242" y="220" font-size="13" fill="#454A52">功率档</text>
+    <rect x="289" y="192" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#8B867C" stroke-width="1"/>
+    <text x="301" y="220" font-size="16" fill="#16181B">全部功率档</text>
+    <text x="453" y="220" font-size="13" fill="#454A52">排序</text>
+    <rect x="487" y="192" width="168" height="44" rx="8" fill="#FFFFFF" stroke="#8B867C" stroke-width="1"/>
+    <text x="499" y="220" font-size="16" fill="#16181B">默认排序</text>
+    <text x="671" y="220" font-size="13" fill="#454A52">车位</text>
+    <rect x="705" y="192" width="96" height="44" rx="8" fill="#FFFFFF" stroke="#8B867C" stroke-width="1"/>
+    <text x="717" y="220" font-size="16" fill="#16181B">80</text>
+    <text x="817" y="220" font-size="13" fill="#454A52">日均时长</text>
+    <rect x="877" y="192" width="96" height="44" rx="8" fill="#FFFFFF" stroke="#8B867C" stroke-width="1"/>
+    <text x="889" y="220" font-size="16" fill="#16181B">6.0</text>
+    <rect x="1296" y="192" width="84" height="44" rx="8" fill="#FFFFFF" stroke="#8B867C" stroke-width="1"/>
+    <text x="1338" y="220" font-size="16" fill="#16181B" text-anchor="middle">清空筛选</text>
+    <text x="60" y="266" font-size="13" fill="#5C626C">车位或日均时长与案例相差超过 20% 的不计入；回收期 = 总投资 ÷ 月均节省。</text>
+
+    <!-- 读数条 -->
+    <rect x="40" y="294" width="437.3" height="98" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="60" y="330" font-size="13" fill="#5C626C">匹配案例数</text>
+    <text x="60" y="374" font-size="32" font-weight="700" fill="#16181B">10</text>
+    <text x="106" y="374" font-size="16" fill="#454A52">个</text>
+    <rect x="501.3" y="294" width="437.3" height="98" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="521.3" y="330" font-size="13" fill="#5C626C">最短回收期</text>
+    <text x="521.3" y="374" font-size="32" font-weight="700" fill="#16181B">20.2</text>
+    <text x="594.3" y="374" font-size="16" fill="#454A52">个月</text>
+    <rect x="962.7" y="294" width="437.3" height="98" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="982.7" y="330" font-size="13" fill="#5C626C">平均单桩投资</text>
+    <text x="982.7" y="374" font-size="32" font-weight="700" fill="#16181B">10.79</text>
+    <text x="1055.7" y="374" font-size="16" fill="#454A52">万元</text>
+
+    <!-- 案例卡：默认状态的前六张 -->
+    <rect x="40" y="416" width="437.3" height="230" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="60" y="450" font-size="13" fill="#5C626C">医院 · 240 kW · 19 根桩</text>
+    <text x="60" y="482" font-size="20" font-weight="600" fill="#16181B">医院 H04 站</text>
+    <text x="60" y="592" font-size="13" fill="#5C626C">车位</text>
+    <text x="250.7" y="592" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">74 个</text>
+    <text x="266.7" y="592" font-size="13" fill="#5C626C">日均时长</text>
+    <text x="457.3" y="592" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">6.2 小时</text>
+    <text x="60" y="620" font-size="13" fill="#5C626C">回收期</text>
+    <text x="250.7" y="620" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">21.7 个月</text>
+    <text x="266.7" y="620" font-size="13" fill="#5C626C">单桩投资</text>
+    <text x="457.3" y="620" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">10.94 万元</text>
+    <rect x="501.3" y="416" width="437.3" height="230" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="521.3" y="450" font-size="13" fill="#5C626C">医院 · 240 kW · 21 根桩</text>
+    <text x="521.3" y="482" font-size="20" font-weight="600" fill="#16181B">医院 H05 站</text>
+    <text x="521.3" y="592" font-size="13" fill="#5C626C">车位</text>
+    <text x="712" y="592" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">80 个</text>
+    <text x="728" y="592" font-size="13" fill="#5C626C">日均时长</text>
+    <text x="918.6" y="592" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">5.6 小时</text>
+    <text x="521.3" y="620" font-size="13" fill="#5C626C">回收期</text>
+    <text x="712" y="620" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">34.6 个月</text>
+    <text x="728" y="620" font-size="13" fill="#5C626C">单桩投资</text>
+    <text x="918.6" y="620" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">11.29 万元</text>
+    <rect x="962.6" y="416" width="437.3" height="230" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="982.6" y="450" font-size="13" fill="#5C626C">医院 · 300 kW · 21 根桩</text>
+    <text x="982.6" y="482" font-size="20" font-weight="600" fill="#16181B">医院 H07 站</text>
+    <text x="982.6" y="592" font-size="13" fill="#5C626C">车位</text>
+    <text x="1173.3" y="592" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">92 个</text>
+    <text x="1189.3" y="592" font-size="13" fill="#5C626C">日均时长</text>
+    <text x="1379.9" y="592" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">6.1 小时</text>
+    <text x="982.6" y="620" font-size="13" fill="#5C626C">回收期</text>
+    <text x="1173.3" y="620" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">20.2 个月</text>
+    <text x="1189.3" y="620" font-size="13" fill="#5C626C">单桩投资</text>
+    <text x="1379.9" y="620" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">14.24 万元</text>
+    <rect x="40" y="670" width="437.3" height="230" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="60" y="704" font-size="13" fill="#5C626C">物流园 · 120 kW · 17 根桩</text>
+    <text x="60" y="736" font-size="20" font-weight="600" fill="#16181B">物流园 L01 站</text>
+    <text x="60" y="846" font-size="13" fill="#5C626C">车位</text>
+    <text x="250.7" y="846" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">66 个</text>
+    <text x="266.7" y="846" font-size="13" fill="#5C626C">日均时长</text>
+    <text x="457.3" y="846" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">6.9 小时</text>
+    <text x="60" y="874" font-size="13" fill="#5C626C">回收期</text>
+    <text x="250.7" y="874" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">43.0 个月</text>
+    <text x="266.7" y="874" font-size="13" fill="#5C626C">单桩投资</text>
+    <text x="457.3" y="874" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">6.32 万元</text>
+    <rect x="501.3" y="670" width="437.3" height="230" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="521.3" y="704" font-size="13" fill="#5C626C">物流园 · 240 kW · 20 根桩</text>
+    <text x="521.3" y="736" font-size="20" font-weight="600" fill="#16181B">物流园 L03 站</text>
+    <text x="521.3" y="846" font-size="13" fill="#5C626C">车位</text>
+    <text x="712" y="846" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">80 个</text>
+    <text x="728" y="846" font-size="13" fill="#5C626C">日均时长</text>
+    <text x="918.6" y="846" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">5.8 小时</text>
+    <text x="521.3" y="874" font-size="13" fill="#5C626C">回收期</text>
+    <text x="712" y="874" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">20.9 个月</text>
+    <text x="728" y="874" font-size="13" fill="#5C626C">单桩投资</text>
+    <text x="918.6" y="874" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">11.76 万元</text>
+    <rect x="962.6" y="670" width="437.3" height="230" rx="12" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1"/>
+    <text x="982.6" y="704" font-size="13" fill="#5C626C">商场 · 120 kW · 17 根桩</text>
+    <text x="982.6" y="736" font-size="20" font-weight="600" fill="#16181B">商场 M01 站</text>
+    <text x="982.6" y="846" font-size="13" fill="#5C626C">车位</text>
+    <text x="1173.3" y="846" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">86 个</text>
+    <text x="1189.3" y="846" font-size="13" fill="#5C626C">日均时长</text>
+    <text x="1379.9" y="846" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">6.1 小时</text>
+    <text x="982.6" y="874" font-size="13" fill="#5C626C">回收期</text>
+    <text x="1173.3" y="874" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">42.3 个月</text>
+    <text x="1189.3" y="874" font-size="13" fill="#5C626C">单桩投资</text>
+    <text x="1379.9" y="874" font-size="16" font-weight="600" fill="#16181B" text-anchor="end">6.67 万元</text>
+  </g>
+</svg>
